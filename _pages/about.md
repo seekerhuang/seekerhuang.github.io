@@ -34,7 +34,7 @@ I am looking for **PhD opportunities for Fall 2027**. If you are interested in d
 - *2025.06*: &nbsp;🎓 Graduated from **Shandong University**. Completed my bachelor thesis with **Excellent**.
 - *2025.01*: &nbsp;🎉 Thrilled to receive an **offer from HKUST(GZ)** for the MPhil program.
 - *2024.03*: &nbsp;🎉 My independent work on "Multimodal Representation Alignment and Efficient Transfer Learning" was accepted to ML4RS of the **Twelfth International Conference on Learning Representations (ICLR 2024)**.
-- *2023.11*: &nbsp;🏆 Achieved **2nd place (Runner-up) in all tracks** of the NeurIPS 2023 Road Event Detection with Requirements Challenge and was invited to give an **oral presentation** at NeurIPS 2023. ***(Competed solo: Track 1 — ranked 2nd out of 318 submissions by different teams, Track 2 — ranked 2nd out of 149 submissions by different teams)***.
+- *2023.11*: &nbsp;🏆 Achieved **2nd place (Runner-up) in all tracks** of the NeurIPS 2023 Road Event Detection with Requirements Challenge and was invited to give an **oral presentation** at NeurIPS 2023. ***(Competed as a One-Person Team: Track 1 — ranked 2nd out of 318 submissions by different teams, Track 2 — ranked 2nd out of 149 submissions by different teams)***.
 
 
 # 📝 Selected Papers 
