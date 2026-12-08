@@ -2,6 +2,8 @@ import json
 import os
 from datetime import datetime, timezone
 from pathlib import Path
+from time import sleep
+from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
@@ -12,8 +14,18 @@ profile_url = 'https://scholar.google.com/citations?' + urlencode({
     'user': scholar_id, 'hl': 'en', 'pagesize': 100,
 })
 request = Request(profile_url, headers={'User-Agent': 'Mozilla/5.0'})
-with urlopen(request, timeout=30) as response:
-    soup = BeautifulSoup(response.read(), 'html.parser')
+for attempt in range(3):
+    try:
+        with urlopen(request, timeout=30) as response:
+            soup = BeautifulSoup(response.read(), 'html.parser')
+        break
+    except HTTPError as error:
+        if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
+            raise
+    except (URLError, TimeoutError):
+        if attempt == 2:
+            raise
+    sleep(5 * (attempt + 1))
 
 name = soup.select_one('#gsc_prf_in')
 total = soup.select_one('#gsc_rsb_st .gsc_rsb_std')

@@ -28,5 +28,21 @@
                 element.replaceChildren(link);
             });
         });
+
+        var starElements = document.querySelectorAll('.show_github_stars[data-github-repo]');
+        Array.prototype.forEach.call(starElements, function (element) {
+            var repository = element.getAttribute('data-github-repo');
+            var parts = repository.split('/');
+            if (parts.length !== 2) return;
+            var filename = 'github_stars_' + encodeURIComponent(parts[0]) + '_' +
+                encodeURIComponent(parts[1]) + '.json';
+            $.getJSON(gsDataBaseUrl + 'google-scholar-stats/' + filename, function (data) {
+                if (data.repository.toLowerCase() !== repository.toLowerCase() ||
+                    !Number.isInteger(data.stars) || data.stars < 0) return;
+                element.src = 'https://img.shields.io/badge/Stars-' + data.stars +
+                    '-blue?style=social&logo=github';
+                element.alt = 'GitHub stars: ' + data.stars;
+            });
+        });
     })
 </script>
