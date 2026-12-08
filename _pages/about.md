@@ -34,7 +34,7 @@ I am looking for **PhD opportunities for Fall 2027**. If you are interested in d
 - *2025.06*: &nbsp;🎓 Graduated from **Shandong University**. Completed my bachelor thesis with **Excellent**.
 - *2025.01*: &nbsp;🎉 Thrilled to receive an **offer from HKUST(GZ)** for the MPhil program.
 - *2024.03*: &nbsp;🎉 My independent work on "Multimodal Representation Alignment and Efficient Transfer Learning" was accepted to ML4RS of the **Twelfth International Conference on Learning Representations (ICLR 2024)**.
-- *2023.11*: &nbsp;🏆 Achieved **2nd place (Runner-up) in all tracks** of the NeurIPS 2023 Road Event Detection with Requirements Challenge and gave an **oral presentation at NeurIPS 2023**. ***(Competed solo: Track 1 — ranked 2nd out of 318 submissions by different teams, Track 2 — ranked 2nd out of 149 submissions by different teams)***.
+- *2023.11*: &nbsp;🏆 Achieved **2nd place (Runner-up) in all tracks** of the NeurIPS 2023 Road Event Detection with Requirements Challenge and was invited to give an **oral presentation** at NeurIPS 2023. ***(Competed solo: Track 1 — ranked 2nd out of 318 submissions by different teams, Track 2 — ranked 2nd out of 149 submissions by different teams)***.
 
 
 # 📝 Selected Papers 
@@ -95,7 +95,7 @@ Fuxiang Zhai<sup>&#42;</sup>, Sixiang Chen<sup>&#42;</sup>, Yingjin Li, Shuaibo 
 
 
 # 🎖 Honors and Awards
-- **2nd Place Worldwide (Runner-up) in All Tracks (Oral Presentation &amp; Competed as a One-Person Team)**, NeurIPS 2023 ROAD-R Challenge, 2023
+- **2nd Place Worldwide (Runner-up) in All Tracks (Oral Presentation &amp; Competed Solo)**, NeurIPS 2023 ROAD-R Challenge, 2023
 - **National Gold Medal**, Chinese Collegiate Algorithm Design &amp; Programming Challenge Contest, 2022
 - **Asian Second Prize (Leader)**, Asia and Pacific Mathematical Contest in Modeling, 2022
 - **Top 0.2% Worldwide (Solo)**, Alibaba Cloud Tianchi Tmall Repurchase Prediction Challenge, 2023
