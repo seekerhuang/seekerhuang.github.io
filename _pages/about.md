@@ -30,6 +30,7 @@ I am looking for **PhD opportunities for Fall 2027**. If you are interested in d
 # 🔥 News
 - *2026.10*: &nbsp;📝 Submitted one paper to **VLDB 2027** (sole first author).
 - *2026.05*: &nbsp;📝 Submitted one paper to **NeurIPS 2026** (co-author).
+- *2025.09*: &nbsp;🎓 Started my MPhil in **Artificial Intelligence** at **HKUST(GZ)** with a **full scholarship**.
 - *2025.06*: &nbsp;🎓 Graduated from **Shandong University**. Completed my bachelor thesis with **Excellent**.
 - *2025.01*: &nbsp;🎉 Thrilled to receive an **offer from HKUST(GZ)** for the MPhil program.
 - *2024.03*: &nbsp;🎉 My independent work on "Multimodal Representation Alignment and Efficient Transfer Learning" was accepted to ML4RS of the **Twelfth International Conference on Learning Representations (ICLR 2024)**.
@@ -94,7 +95,7 @@ Fuxiang Zhai<sup>&#42;</sup>, Sixiang Chen<sup>&#42;</sup>, Yingjin Li, Shuaibo 
 
 
 # 🎖 Honors and Awards
-- **2nd Place (Runner-up) in All Tracks (Oral Presentation &amp; Solo)**, NeurIPS 2023 ROAD-R Challenge, 2023
+- **2nd Place Worldwide (Runner-up) in All Tracks (Oral Presentation &amp; Solo)**, NeurIPS 2023 ROAD-R Challenge, 2023
 - **National Gold Medal**, Chinese Collegiate Algorithm Design &amp; Programming Challenge Contest, 2022
 - **Asian Second Prize (Leader)**, Asia and Pacific Mathematical Contest in Modeling, 2022
 - **Top 0.2% Worldwide (Solo)**, Alibaba Cloud Tianchi Tmall Repurchase Prediction Challenge, 2023
@@ -118,7 +119,7 @@ Publication of CN116246424B.
     <span class="education-entry__logo"><img src="{{ '/assets/images/education/hkust.svg' | relative_url }}" width="34" height="52" loading="lazy" alt="" /></span>
     <div class="education-entry__content">
       <strong class="education-entry__school">The Hong Kong University of Science and Technology (Guangzhou)</strong>
-      <div class="education-entry__details">MPhil Student in <strong>Artificial Intelligence</strong> <span class="education-entry__date">2025 - (expected 2027)</span></div>
+      <div class="education-entry__details">MPhil Student in <strong>Artificial Intelligence</strong> (Full Scholarship) <span class="education-entry__date">2025 - (expected 2027)</span></div>
       <div class="education-entry__details">Advisor: <a href="https://scholar.google.com/citations?user=cVDF1tkAAAAJ">Prof. Hui Xiong</a>.</div>
     </div>
   </li>
@@ -132,7 +133,7 @@ Publication of CN116246424B.
   </li>
 </ul>
 
-- *Language*: English (IELTS 7.0, Writing 7.0), Chinese.
+- *Language*: **English (IELTS 7.0, Writing 7.0)**, Chinese.
 
 # 💼 Academic Service
 - *Journal Reviewer*: **IEEE Transactions on Artificial Intelligence (TAI)**.
