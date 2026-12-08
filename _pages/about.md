@@ -95,7 +95,7 @@ Fuxiang Zhai<sup>&#42;</sup>, Sixiang Chen<sup>&#42;</sup>, Yingjin Li, Shuaibo 
 
 
 # 🎖 Honors and Awards
-- **2nd Place Worldwide (Runner-up) in All Tracks (Oral Presentation &amp; Solo)**, NeurIPS 2023 ROAD-R Challenge, 2023
+- **2nd Place Worldwide (Runner-up) in All Tracks (Oral Presentation &amp; Competed as a One-Person Team)**, NeurIPS 2023 ROAD-R Challenge, 2023
 - **National Gold Medal**, Chinese Collegiate Algorithm Design &amp; Programming Challenge Contest, 2022
 - **Asian Second Prize (Leader)**, Asia and Pacific Mathematical Contest in Modeling, 2022
 - **Top 0.2% Worldwide (Solo)**, Alibaba Cloud Tianchi Tmall Repurchase Prediction Challenge, 2023
