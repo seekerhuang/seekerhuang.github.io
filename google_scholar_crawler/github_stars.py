@@ -1,4 +1,5 @@
 import json
+import re
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -15,18 +16,20 @@ REPOSITORIES = (
 results = Path('results')
 results.mkdir(exist_ok=True)
 headers = {
-    'Accept': 'application/vnd.github+json',
+    'Accept': 'application/json',
     'User-Agent': 'personal-page-stats',
 }
 failed = []
 for repository in REPOSITORIES:
     try:
-        request = Request('https://api.github.com/repos/' + repository, headers=headers)
+        request = Request('https://img.shields.io/github/stars/' + repository + '.json', headers=headers)
         with urlopen(request, timeout=30) as response:
             data = json.load(response)
-        stars = data['stargazers_count']
-        if type(stars) is not int or stars < 0:
+        stars = data['message']
+        if not isinstance(stars, str) or not re.fullmatch(r'\d+(?:\.\d+)?[kMGT]?', stars):
             raise ValueError('Invalid GitHub star count')
+        if stars.isdigit():
+            stars = int(stars)
         owner, name = repository.split('/')
         output = {
             'repository': repository,
