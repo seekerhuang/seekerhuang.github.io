@@ -107,3 +107,65 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+.education-list {
+    list-style: none;
+    margin: 0 0 .75em;
+    padding: 0;
+}
+
+.education-entry {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin: 0;
+    padding: .8em 0;
+}
+
+.education-entry + .education-entry {
+    border-top: 1px solid #e9edef;
+}
+
+.education-entry__logo {
+    display: flex;
+    flex: 0 0 68px;
+    align-items: center;
+    justify-content: center;
+    height: 68px;
+}
+
+.education-entry__logo img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 58px;
+    max-height: 58px;
+}
+
+.education-entry__content {
+    min-width: 0;
+    line-height: 1.5;
+}
+
+.education-entry__details {
+    font-size: .95em;
+}
+
+.education-entry__date {
+    color: #70787e;
+}
+
+.education-entry__date::before {
+    content: "·";
+    margin-right: .35em;
+}
+
+@media (max-width: 480px) {
+    .education-entry__date {
+        display: block;
+    }
+
+    .education-entry__date::before {
+        content: none;
+    }
+}

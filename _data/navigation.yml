@@ -15,11 +15,11 @@ main:
   - title: "Patents"
     url: "/#-patents"
 
-  - title: "Academic Service"
-    url: "/#-academic-service"
-
   - title: "Educations"
     url: "/#-educations"
+
+  - title: "Academic Service"
+    url: "/#-academic-service"
 
   - title: "Oral Presentations"
     url: "/#-oral-presentations"

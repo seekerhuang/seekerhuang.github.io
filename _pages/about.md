@@ -89,13 +89,30 @@ Jiahui Cui, **Tengjun Huang**, Dongxu Liu, Xiaohuan Zhao, Siyuan Niu, Jiayi Lu, 
 Publication of CN116246424B.  
 <!-- [[**Patent**](https://patents.google.com/patent/CN116246424A/en)]   -->
 
+# 📖 Educations
+<ul class="education-list">
+  <li class="education-entry">
+    <span class="education-entry__logo"><img src="{{ '/assets/images/education/hkust.svg' | relative_url }}" alt="" /></span>
+    <div class="education-entry__content">
+      <strong class="education-entry__school">The Hong Kong University of Science and Technology (Guangzhou)</strong>
+      <div class="education-entry__details">MPhil Student in <strong>Artificial Intelligence</strong> <span class="education-entry__date">2025 - (expected 2027)</span></div>
+      <div class="education-entry__details">Advisor: <a href="https://scholar.google.com/citations?user=cVDF1tkAAAAJ">Prof. Hui Xiong</a>.</div>
+    </div>
+  </li>
+  <li class="education-entry">
+    <span class="education-entry__logo"><img src="{{ '/assets/images/education/sdu.svg' | relative_url }}" alt="" /></span>
+    <div class="education-entry__content">
+      <strong class="education-entry__school">Shandong University</strong>
+      <div class="education-entry__details">B.Eng. in <strong>Artificial Intelligence</strong> <span class="education-entry__date">2021 - 2025</span></div>
+      <div class="education-entry__details">Advisor: <a href="https://scholar.google.com/citations?user=aZZfn90AAAAJ">Prof. Jianhua Yin</a>.</div>
+    </div>
+  </li>
+</ul>
+
+- *Language*: English (IELTS 7.0, Writing 7.0), Chinese.
+
 # 💼 Academic Service
 - *Journal Reviewer*: **IEEE Transactions on Artificial Intelligence (TAI)**.
-
-# 📖 Educations
-- *2025 - (expected 2027)*: MPhil Student in **Artificial Intelligence**, The Hong Kong University of Science and Technology (Guangzhou). Advisor: [Prof. Hui Xiong](https://scholar.google.com/citations?user=cVDF1tkAAAAJ).
-- *2021 - 2025*: B.Eng. in **Artificial Intelligence**, Shandong University. Advisor: [Prof. Jianhua Yin](https://scholar.google.com/citations?user=aZZfn90AAAAJ).
-- *Language*: English (IELTS 7.0, Writing 7.0), Chinese.
 
 # 💬 Oral Presentations
 - *Dec 2023*, the Thirty-seventh Annual Conference on Neural Information Processing Systems (NeurIPS 2023), Ernest N. Morial Convention Center, New Orleans, US, Room 353.
