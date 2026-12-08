@@ -17,19 +17,26 @@
                 if (!publication) return;
                 var numCitations = publication['num_citations'];
                 var link = document.createElement('a');
+                link.className = 'paper-link paper-link--scholar';
                 link.href = 'https://scholar.google.com/citations?view_op=view_citation&user=' +
                     encodeURIComponent(paperId.split(':')[0]) + '&citation_for_view=' + encodeURIComponent(paperId);
-                var badge = document.createElement('img');
-                badge.src = 'https://img.shields.io/badge/Citations-' + numCitations +
-                    '-blue?style=social&logo=googlescholar';
-                badge.alt = 'Google Scholar citations: ' + numCitations;
-                badge.title = 'Google Scholar citations';
-                link.appendChild(badge);
+                var brand = document.createElement('span');
+                brand.className = 'paper-link__brand';
+                var icon = document.createElement('i');
+                icon.className = 'fas fa-graduation-cap';
+                icon.setAttribute('aria-hidden', 'true');
+                brand.appendChild(icon);
+                brand.appendChild(document.createTextNode('Scholar'));
+                var value = document.createElement('span');
+                value.className = 'paper-link__value';
+                value.textContent = numCitations + ' citations';
+                link.appendChild(brand);
+                link.appendChild(value);
                 element.replaceChildren(link);
             });
         });
 
-        var starElements = document.querySelectorAll('.show_github_stars[data-github-repo]');
+        var starElements = document.querySelectorAll('.paper-link__stars[data-github-repo]');
         Array.prototype.forEach.call(starElements, function (element) {
             var repository = element.getAttribute('data-github-repo');
             var parts = repository.split('/');
@@ -41,9 +48,7 @@
                 if (typeof data.repository !== 'string' ||
                     data.repository.toLowerCase() !== repository.toLowerCase() ||
                     !/^\d+(?:\.\d+)?[kMGT]?$/.test(stars)) return;
-                element.src = 'https://img.shields.io/badge/Stars-' + encodeURIComponent(stars) +
-                    '-blue?style=social&logo=github';
-                element.alt = 'GitHub stars: ' + stars;
+                element.textContent = ' · ★ ' + stars;
             });
         });
     })

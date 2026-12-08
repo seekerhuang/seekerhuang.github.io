@@ -1,0 +1,10 @@
+<a class="paper-link paper-link--{{ include.kind | escape }}" href="{{ include.url | escape }}">
+  <span class="paper-link__brand">
+    {% case include.kind %}
+    {% when "arxiv" %}<img class="paper-link__icon paper-link__icon--light" src="{{ '/assets/images/arxiv.svg' | relative_url }}" width="15" height="15" alt=""> arXiv
+    {% when "iclr" %}<img class="paper-link__icon paper-link__icon--iclr" src="{{ '/assets/images/iclr.svg' | relative_url }}" width="20" height="20" alt="ICLR"> Official
+    {% when "github" %}<i class="fab fa-github" aria-hidden="true"></i> GitHub
+    {% endcase %}
+  </span>
+  <span class="paper-link__value">{{ include.label | escape }}{% if include.stars %}<span class="paper-link__stars" data-github-repo="{{ include.stars | escape }}"></span>{% endif %}</span>
+</a>

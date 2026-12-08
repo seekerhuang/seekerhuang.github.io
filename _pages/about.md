@@ -31,7 +31,7 @@ I am looking for **PhD opportunities for Fall 2027**. If you are interested in d
 - *2026.05*: &nbsp;📝 Submitted one paper to **NeurIPS 2026** (co-author).
 - *2025.06*: &nbsp;🎓 Graduated from **Shandong University**. Completed my bachelor thesis with **Excellent**.
 - *2025.01*: &nbsp;🎉 Thrilled to receive an **offer from HKUST(GZ)** for the MPhil program.
-- *2024.03*: &nbsp;🎉 My independent work on "Multimodal Representation Alignment and Efficient Transfer Learning" was accepted to the workshop of **The Twelfth International Conference on Learning Representations (ICLR 2024)**.
+- *2024.03*: &nbsp;🎉 My independent work on "Multimodal Representation Alignment and Efficient Transfer Learning" was accepted to ML4RS of the **Twelfth International Conference on Learning Representations (ICLR 2024)**.
 - *2023.11*: &nbsp;🏆 Achieved **2nd place (Runner-up) in all tracks** of the NeurIPS 2023 Road Event Detection with Requirements Challenge and gave an **oral presentation at NeurIPS 2023**. ***(Competed solo: Track 1 — ranked 2nd out of 318 submissions by different teams, Track 2 — ranked 2nd out of 149 submissions by different teams)***.
 
 
@@ -41,8 +41,12 @@ I am looking for **PhD opportunities for Fall 2027**. If you are interested in d
 
 <h2><b>Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation</b></h2>
 **Tengjun Huang**, Yijie Xu, Fuxiang Zhai, Hui Xiong<sup>†</sup><br>
-*Under review.*<br>
-[[**Arxiv**](https://arxiv.org/abs/2612.09090)]  <a href="https://github.com/seekerhuang/HintFork"><img class="show_github_stars" data-github-repo="seekerhuang/HintFork" src="https://img.shields.io/github/stars/seekerhuang/HintFork.svg?style=social&amp;label=Stars" alt="GitHub stars" /></a>
+*Under review.*
+
+<div class="paper-links">
+  {% include paper-badge.html kind="arxiv" url="https://arxiv.org/abs/2612.09090" label="2612.09090" %}
+  {% include paper-badge.html kind="github" url="https://github.com/seekerhuang/HintFork" label="Code" stars="seekerhuang/HintFork" %}
+</div>
 
 <h2><b>Reprise: One Graph Pass for Two GNN Updates</b></h2>
 **Tengjun Huang**, Haiqi Jiang, Fuxiang Zhai, Yijie Xu, Hui Xiong<sup>†</sup><br>
@@ -50,23 +54,41 @@ I am looking for **PhD opportunities for Fall 2027**. If you are interested in d
 
 <h2><b>Efficient Remote Sensing with Harmonized Transfer Learning and Modality Alignment</b></h2>  
 **Tengjun Huang**  
-*The Twelfth International Conference on Learning Representations (ICLR 2024), ML4RS.*<br>
-[[**Paper**](https://iclr.cc/media/iclr-2024/Slides/22002.pdf)]  [[**Arxiv**](https://arxiv.org/abs/2404.18253)]  <a href="https://github.com/seekerhuang/HarMA"><img class="show_github_stars" data-github-repo="seekerhuang/HarMA" src="https://img.shields.io/github/stars/seekerhuang/HarMA.svg?style=social&amp;label=Stars" alt="GitHub stars" /></a>  <span class="show_paper_citations" data="K09z_dEAAAAJ:d1gkVwhDpl0C"></span>
+*The Twelfth International Conference on Learning Representations (ICLR 2024), ML4RS.*
+
+<div class="paper-links">
+  {% include paper-badge.html kind="iclr" url="https://iclr.cc/media/iclr-2024/Slides/22002.pdf" label="Paper" %}
+  {% include paper-badge.html kind="arxiv" url="https://arxiv.org/abs/2404.18253" label="2404.18253" %}
+  {% include paper-badge.html kind="github" url="https://github.com/seekerhuang/HarMA" label="Code" stars="seekerhuang/HarMA" %}
+  <span class="show_paper_citations" data="K09z_dEAAAAJ:d1gkVwhDpl0C"></span>
+</div>
 
 <h2><b>FoLA: Latent Forethought Guides Unified Image Generation</b></h2>
 Fuxiang Zhai, Sixiang Chen, **Tengjun Huang**, Yingjin Li, Lei Zhu<sup>†</sup><br>
-*Under review.*<br>
-[[**Arxiv**](https://arxiv.org/abs/2611.36426)]  <a href="https://github.com/fuxiangzhai/FoLA"><img class="show_github_stars" data-github-repo="fuxiangzhai/FoLA" src="https://img.shields.io/github/stars/fuxiangzhai/FoLA.svg?style=social&amp;label=Stars" alt="GitHub stars" /></a>
+*Under review.*
+
+<div class="paper-links">
+  {% include paper-badge.html kind="arxiv" url="https://arxiv.org/abs/2611.36426" label="2611.36426" %}
+  {% include paper-badge.html kind="github" url="https://github.com/fuxiangzhai/FoLA" label="Code" stars="fuxiangzhai/FoLA" %}
+</div>
 
 <h2><b>PlayCompass: Recursive Self-Improvement for Game Generation with Visually Grounded Evolving Rubrics</b></h2>
 Fuxiang Zhai, Sixiang Chen, **Tengjun Huang**, Lei Zhu<sup>†</sup><br>
-*Under review.*<br>
-[[**Arxiv**](https://arxiv.org/abs/2611.36378)]  <a href="https://github.com/fuxiangzhai/PlayCompass"><img class="show_github_stars" data-github-repo="fuxiangzhai/PlayCompass" src="https://img.shields.io/github/stars/fuxiangzhai/PlayCompass.svg?style=social&amp;label=Stars" alt="GitHub stars" /></a>
+*Under review.*
+
+<div class="paper-links">
+  {% include paper-badge.html kind="arxiv" url="https://arxiv.org/abs/2611.36378" label="2611.36378" %}
+  {% include paper-badge.html kind="github" url="https://github.com/fuxiangzhai/PlayCompass" label="Code" stars="fuxiangzhai/PlayCompass" %}
+</div>
 
 <h2><b>Latent Action Control for Reasoning-Guided Unified Image Generation</b></h2>  
 Fuxiang Zhai<sup>&#42;</sup>, Sixiang Chen<sup>&#42;</sup>, Yingjin Li, Shuaibo Li, Jianyu Lai, **Tengjun Huang**, Lei Zhu<sup>†</sup>  
-*Under review.*<br>
-[[**Arxiv**](https://arxiv.org/abs/2605.16961)]  <span class="show_paper_citations" data="K09z_dEAAAAJ:9yKSN-GCB0IC"></span>
+*Under review.*
+
+<div class="paper-links">
+  {% include paper-badge.html kind="arxiv" url="https://arxiv.org/abs/2605.16961" label="2605.16961" %}
+  <span class="show_paper_citations" data="K09z_dEAAAAJ:9yKSN-GCB0IC"></span>
+</div>
 
 
 
