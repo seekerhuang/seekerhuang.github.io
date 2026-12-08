@@ -186,26 +186,26 @@ h1:before, .anchor:before {
 .page__content a.paper-link {
     display: inline-flex;
     align-items: stretch;
-    overflow: hidden;
-    border: 1px solid rgba(24, 31, 40, .18);
+    border: 1px solid #dedfdf;
     border-radius: 4px;
-    color: #fff;
+    background: #f8f8f7;
+    color: #41494e;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    font-size: .75rem;
-    font-weight: 600;
+    font-size: .8rem;
+    font-weight: 500;
     line-height: 1;
     text-decoration: none;
     vertical-align: middle;
 }
 
 .page__content a.paper-link:hover {
-    color: #fff;
+    border-color: #a6acae;
+    background: #f1f2f1;
     text-decoration: none;
-    box-shadow: 0 2px 6px rgba(35, 57, 73, .18);
 }
 
 .page__content a.paper-link:focus-visible {
-    outline: 2px solid #40809b;
+    outline: 2px solid #555f65;
     outline-offset: 2px;
 }
 
@@ -224,25 +224,20 @@ h1:before, .anchor:before {
 
 .paper-link__brand {
     gap: .3rem;
-    background: #303641;
-    color: #f6f8fa;
 }
 
 .paper-link__value {
-    background: #4c5968;
+    padding-inline-start: 0;
+    font-weight: 600;
     font-variant-numeric: tabular-nums;
 }
 
-.paper-link--iclr .paper-link__value {
-    background: #365f96;
-}
-
-.paper-link--arxiv .paper-link__value {
-    background: #b31b1b;
-}
-
-.paper-link--scholar .paper-link__value {
-    background: #1a73e8;
+.paper-link__value::before {
+    content: "";
+    width: 1px;
+    height: .9em;
+    margin-inline-end: .45rem;
+    background: #d4d7d8;
 }
 
 .paper-link__icon {
@@ -252,14 +247,10 @@ h1:before, .anchor:before {
     object-fit: contain;
 }
 
-.paper-link__icon--light {
-    filter: brightness(0) invert(1);
-}
-
 .paper-link__icon--iclr {
     width: 1.3rem;
     height: 1.3rem;
-    filter: brightness(1.2);
+    filter: brightness(.72);
 }
 
 .paper-link--iclr .paper-link__brand {

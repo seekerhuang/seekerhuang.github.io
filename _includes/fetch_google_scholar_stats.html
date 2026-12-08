@@ -22,9 +22,12 @@
                     encodeURIComponent(paperId.split(':')[0]) + '&citation_for_view=' + encodeURIComponent(paperId);
                 var brand = document.createElement('span');
                 brand.className = 'paper-link__brand';
-                var icon = document.createElement('i');
-                icon.className = 'fas fa-graduation-cap';
-                icon.setAttribute('aria-hidden', 'true');
+                var icon = document.createElement('img');
+                icon.className = 'paper-link__icon';
+                icon.src = "{{ '/assets/images/google-scholar.svg' | relative_url }}";
+                icon.width = 15;
+                icon.height = 15;
+                icon.alt = '';
                 brand.appendChild(icon);
                 brand.appendChild(document.createTextNode('Scholar'));
                 var value = document.createElement('span');
