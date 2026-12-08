@@ -40,6 +40,15 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
+/* The four profile icons use a subset of the existing solid font. */
+@font-face {
+    font-family: "Font Awesome 5 Free";
+    font-style: normal;
+    font-weight: 900;
+    src: url("../fonts/fa-profile.woff2") format("woff2");
+    unicode-range: U+F041, U+F0C1, U+F0E0, U+F19D;
+}
+
 .paper-box {
     display: flex;
     justify-content: left;

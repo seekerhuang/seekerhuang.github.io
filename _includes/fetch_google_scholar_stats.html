@@ -1,5 +1,5 @@
 <script>
-    $(document).ready(function () {
+    document.addEventListener('DOMContentLoaded', function () {
         {% if site.google_scholar_stats_use_cdn %}
         var gsDataBaseUrl = 'https://cdn.jsdelivr.net/gh/{{ site.repository }}@'
         {% else %}
@@ -24,6 +24,7 @@
                 brand.className = 'paper-link__brand';
                 var icon = document.createElement('img');
                 icon.className = 'paper-link__icon';
+                icon.loading = 'lazy';
                 icon.src = "{{ '/assets/images/google-scholar.svg' | relative_url }}";
                 icon.width = 15;
                 icon.height = 15;
@@ -54,5 +55,5 @@
                 element.textContent = ' · ★ ' + stars;
             });
         });
-    })
+    });
 </script>

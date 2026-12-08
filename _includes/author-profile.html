@@ -4,9 +4,13 @@
 
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
-  <div class="author__avatar">
-    <img src="{{ author.avatar }}" class="author__avatar" alt="{{ author.name }}">
-  </div>
+  <picture class="author__avatar">
+    {% if author.avatar_webp_srcset %}
+      <source type="image/webp" srcset="{{ author.avatar_webp_srcset | escape }}" sizes="(min-width: 925px) 175px, 75px">
+    {% endif %}
+    <img class="author__avatar" src="{{ author.avatar | escape }}"
+         width="512" height="512" fetchpriority="high" alt="{{ author.name | escape }}">
+  </picture>
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
