@@ -92,7 +92,7 @@ Publication of CN116246424B.
 # 📖 Educations
 <ul class="education-list">
   <li class="education-entry">
-    <span class="education-entry__logo"><img src="{{ '/assets/images/education/hkust.svg' | relative_url }}" alt="" /></span>
+    <span class="education-entry__logo"><img src="{{ '/assets/images/education/hkust.svg' | relative_url }}" width="34" height="52" alt="" /></span>
     <div class="education-entry__content">
       <strong class="education-entry__school">The Hong Kong University of Science and Technology (Guangzhou)</strong>
       <div class="education-entry__details">MPhil Student in <strong>Artificial Intelligence</strong> <span class="education-entry__date">2025 - (expected 2027)</span></div>
@@ -100,7 +100,7 @@ Publication of CN116246424B.
     </div>
   </li>
   <li class="education-entry">
-    <span class="education-entry__logo"><img src="{{ '/assets/images/education/sdu.svg' | relative_url }}" alt="" /></span>
+    <span class="education-entry__logo"><img src="{{ '/assets/images/education/sdu.svg' | relative_url }}" width="51" height="52" alt="" /></span>
     <div class="education-entry__content">
       <strong class="education-entry__school">Shandong University</strong>
       <div class="education-entry__details">B.Eng. in <strong>Artificial Intelligence</strong> <span class="education-entry__date">2021 - 2025</span></div>
